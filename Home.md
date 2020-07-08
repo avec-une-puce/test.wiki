@@ -3,7 +3,7 @@
 ## A
 [Abacuses](###abacuses)
 
-Abacuses are strange, naturally occurring, mathematically impossible geological structures. There are numerous varieties found throughout the world, often deep underground, as in the beryl abacus. It is widely believed that these abacuses were the earliest teachers of mathematical principles to the Craters of the Astarno Rift Valley.
+Abacuses are strange, naturally occurring, mathematically impossible geological structures. There are numerous varieties found throughout the world, often deep underground, as in the beryl abacus. It is widely believed that these abacuses were the earliest teachers of mathematical principles to the [Craters](https://github.com/avec-une-puce/TEST/wiki###craters) of the Astarno Rift Valley.
 
 ## B
 [Beryl abacuses](###beryl-abacuses)
