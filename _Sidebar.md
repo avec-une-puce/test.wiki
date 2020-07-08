@@ -1,6 +1,6 @@
-# [A](https://github.com/avec-une-puce/TEST/wiki#a)
-## [Abacuses](https://github.com/avec-une-puce/TEST/wiki#abacuses)
+# [A](https://github.com/avec-une-puce/test/wiki#a)
+## [Abacuses](https://github.com/avec-une-puce/test/wiki#abacuses)
 
-# [B](https://github.com/avec-une-puce/TEST/wiki#b)
+# [B](https://github.com/avec-une-puce/test/wiki#b)
 
-# [C](https://github.com/avec-une-puce/TEST/wiki#c)
+# [C](https://github.com/avec-une-puce/test/wiki#c)
