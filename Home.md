@@ -12,7 +12,7 @@ Beryl [abacuses](https://github.com/avec-une-puce/TEST/wiki###abacuses) are foun
 
 [Borderline rats](###borderline-rat)
 
-Borderline rats have rarely been seen, the [Craters](###craters) report. This is not surprising, as borderline rats barely exist in our plane. One can think of the body of a borderline rat as an iceberg, whose mass is 90% submerged in the depths of another dimension. Only the tip of its nose protrudes into our world. 
+Borderline rats have rarely been seen, the [Craters](https://github.com/avec-une-puce/TEST/wiki###craters) report. This is not surprising, as borderline rats barely exist in our plane. One can think of the body of a borderline rat as an iceberg, whose mass is 90% submerged in the depths of another dimension. Only the tip of its nose protrudes into our world. 
 
 ## C
 [Craters](###craters)
