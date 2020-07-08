@@ -12,7 +12,7 @@ Beryl [abacuses](###abacuses) are found deep underground in subterranean caverns
 
 [Borderline rats](###borderline-rat)
 
-Borderline rats have rarely been seen, the craters report. This is not surprising, as borderline rats barely exist in our plane. One can think of the body of a borderline rat as an iceberg, whose mass is 90% submerged in the depths of another dimension. Only the tip of its nose protrudes into our world. 
+Borderline rats have rarely been seen, the [craters](###craters) report. This is not surprising, as borderline rats barely exist in our plane. One can think of the body of a borderline rat as an iceberg, whose mass is 90% submerged in the depths of another dimension. Only the tip of its nose protrudes into our world. 
 
 ## C
 [Craters](###craters)
